@@ -1,0 +1,1 @@
+/* Print all the substrings of a given string inwhich first and last character is same */
